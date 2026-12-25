@@ -1,0 +1,10 @@
+# Zimun management MCP
+
+> Lets a business manage its Zimun organization (services, team, resources, appointments, settings) from an AI assistant. Endpoint: https://zimun.online/mcp/manage. OAuth sign-in or a management API client. Pro and Advanced plans; the owner must switch it on.
+
+Ask the user before any change. Deletes are permanent; cancel and reschedule email the customer.
+
+- [Overview](README.md)
+- [Access](docs/access.md)
+- [Tools](docs/tools.md)
+- [Errors](docs/errors.md)
