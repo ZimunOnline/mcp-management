@@ -10,7 +10,7 @@ This is for the business itself. For customers booking an appointment, see [mcp-
 
 ## Before you connect
 
-1. The organization is on **Pro or Advanced**.
+1. The organization is on **Pro**.
 2. The owner switched **Management MCP** on under **Settings → MCP**, in *Full access* or *Read-only*. The data processing agreement must be on record first.
 
 ## Connect
